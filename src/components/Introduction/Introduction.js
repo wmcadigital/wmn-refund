@@ -90,13 +90,23 @@ const Introduction = ({ setIsFormStarted }) => {
           </li>
           <li>you can rejoin one month after your last payment</li>
         </ul>
-        <p>
+        {/* <p>
           If you joined less than 3 months ago, you may not be able to cancel
           until your minimum term has ended.
         </p>
         <p>
           If you have a child Direct Debit and cancel before making 10 payments,
           you will not receive your last two tickets free.
+        </p> */}
+        <h2>Want to pause rather than cancel?</h2>
+        <p>
+          This form will <strong>cancel your Direct Debit</strong>.
+        </p>
+        <p>
+          If you just want to{' '}
+          <strong>pause your payments for one month or longer</strong>, please
+          call us instead. We can suspend your Direct Debit so you can restart
+          it when you need it again.
         </p>
         <h2>Before you start</h2>
         <h3>You&apos;ll need:</h3>
